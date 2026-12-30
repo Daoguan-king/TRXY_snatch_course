@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">公选课抢课器 —— 铜仁学院教务系统公选课自动抢课工具</title>
+  <desc id="hero-desc">左侧是项目名与功能说明：粘贴选课页 URL，自动识别学号、轮次与 Token，按 2 学分优先自动轮询抢课；右侧是终端窗口示例，显示每轮进度与彩色 [+][-][!][*] 状态日志。</desc>
+
+  <!-- 背景 -->
+  <rect width="1200" height="360" rx="18" fill="#0c0d0e"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="17.5" fill="none" stroke="#22262a" stroke-width="1.5"/>
+
+  <!-- 左侧：标题与功能说明 -->
+  <g id="title-block" font-family="'PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Segoe UI',sans-serif">
+    <text x="56" y="86" font-size="20" fill="#8b949e" letter-spacing="0.5"><tspan fill="#00e676" font-family="ui-monospace,Consolas,monospace">[+]</tspan> 铜仁学院 · 教务系统选课工具</text>
+    <text x="56" y="160" font-size="60" font-weight="700" fill="#f0f3f5">公选课抢课器</text>
+    <text x="56" y="210" font-size="23" fill="#c2c9d1">粘贴选课页 URL，自动识别学号 / 轮次 / Token</text>
+    <text x="56" y="244" font-size="23" fill="#c2c9d1">2 学分优先 · 最多 4 门 · 自由勾选课程</text>
+
+    <g id="chips" font-size="18" fill="#d0d6dc">
+      <rect x="56" y="284" width="146" height="40" rx="9" fill="#16181b" stroke="#2a2d31"/>
+      <text x="129" y="310" text-anchor="middle">Python 零依赖</text>
+      <rect x="210" y="284" width="124" height="40" rx="9" fill="#16181b" stroke="#2a2d31"/>
+      <text x="272" y="310" text-anchor="middle">Tkinter GUI</text>
+      <rect x="342" y="284" width="156" height="40" rx="9" fill="#16181b" stroke="#2a2d31"/>
+      <text x="420" y="310" text-anchor="middle">CLI · 系统终端</text>
+      <rect x="506" y="284" width="162" height="40" rx="9" fill="#16181b" stroke="#2a2d31"/>
+      <text x="587" y="310" text-anchor="middle">Kali 风格日志</text>
+    </g>
+  </g>
+
+  <!-- 右侧：真实日志样例的终端窗口 -->
+  <g id="terminal" font-family="ui-monospace,'Cascadia Mono','SFMono-Regular',Menlo,Consolas,'Noto Sans Mono CJK SC Regular',monospace">
+    <rect x="676" y="42" width="468" height="276" rx="14" fill="#141619" stroke="#2a2d31" stroke-width="1.5"/>
+    <circle cx="702" cy="68" r="5.5" fill="#3a3d42"/>
+    <circle cx="720" cy="68" r="5.5" fill="#3a3d42"/>
+    <circle cx="738" cy="68" r="5.5" fill="#3a3d42"/>
+    <text x="760" y="74" font-size="16" fill="#8b949e">终端 — 选课日志</text>
+    <text x="1124" y="74" font-size="15" fill="#5f6b76" text-anchor="end">2026-12-31 12:34:56</text>
+    <line x1="676" y1="90" x2="1144" y2="90" stroke="#2a2d31" stroke-width="1.5"/>
+
+    <text x="696" y="131" font-size="19"><tspan fill="#b0b0b0">[*]</tspan><tspan fill="#d0d0d0"> 第42轮 | 可选 0/73 | 已选 1/4 门</tspan></text>
+    <text x="696" y="169" font-size="19"><tspan fill="#00e676">[+]</tspan><tspan fill="#d0d0d0"> 选课成功: 家具鉴赏 2.0 学分</tspan></text>
+    <text x="696" y="207" font-size="19"><tspan fill="#ffd740">[!]</tspan><tspan fill="#d0d0d0"> 时间冲突，600 秒内跳过该课</tspan></text>
+    <text x="696" y="245" font-size="19"><tspan fill="#ff5555">[-]</tspan><tspan fill="#d0d0d0"> 选课被拒绝: 该教学班人数已满</tspan></text>
+    <text x="696" y="283" font-size="19"><tspan fill="#b0b0b0">[*]</tspan><tspan fill="#d0d0d0"> 截止 2026-12-31 23:59:59 自动停止</tspan></text>
+  </g>
+</svg>
